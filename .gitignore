@@ -1,0 +1,7 @@
+# simulation cache and rendered frames
+cache*/
+frames/
+*.blend
+*.blend1
+sound.wav
+__pycache__/
